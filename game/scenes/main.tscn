@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://81c0ifakfnfw"]
+
+[ext_resource type="PackedScene" uid="uid://dahb3k6tp3m6g" path="res://scenes/player.tscn" id="1_o5qli"]
+[ext_resource type="PackedScene" uid="uid://fu7e1hykwktu" path="res://scenes/floor.tscn" id="2_0wfyh"]
+[ext_resource type="PackedScene" uid="uid://b3jc8oqgk2j0a" path="res://scenes/jump_boost.tscn" id="3_sugp2"]
+
+[node name="Node2D" type="Node2D" unique_id=656223452]
+
+[node name="player" parent="." unique_id=1732315940 instance=ExtResource("1_o5qli")]
+position = Vector2(809, 512)
+
+[node name="floor" parent="." unique_id=451222085 instance=ExtResource("2_0wfyh")]
+position = Vector2(65, 665)
+
+[node name="platform2" parent="." unique_id=1445869710 instance=ExtResource("2_0wfyh")]
+position = Vector2(-648, 540)
+
+[node name="platform3" parent="." unique_id=190467152 instance=ExtResource("2_0wfyh")]
+position = Vector2(723, 400)
+
+[node name="jumpBoost" parent="." unique_id=1097892751 instance=ExtResource("3_sugp2")]
+position = Vector2(502, 516)
