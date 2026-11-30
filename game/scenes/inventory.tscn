@@ -1,0 +1,161 @@
+[gd_scene format=3 uid="uid://bm2cgj67d1007"]
+
+[ext_resource type="Texture2D" uid="uid://bs1d1q872wvob" path="res://sprites/Inventory/Sample-InventorySlotsSet.png" id="1_qw0r6"]
+[ext_resource type="Script" uid="uid://beqi4fx7t0stk" path="res://scriptGD/inventory.gd" id="1_ty45s"]
+[ext_resource type="Script" uid="uid://dfnlcl85wyal1" path="res://scriptGD/Slot.gd" id="2_hj2ta"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_hj2ta"]
+load_path = "res://.godot/imported/Sample-InventorySlotsSet.png-76859b2319e1321e3b18efe8cf131876.ctex"
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_wsu7u"]
+texture = SubResource("CompressedTexture2D_hj2ta")
+region_rect = Rect2(0, 79, 24, 24)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_gjvlt"]
+texture = ExtResource("1_qw0r6")
+region_rect = Rect2(448, 79, 24, 24)
+
+[node name="Node2D" type="Node2D" unique_id=1776002208]
+z_index = 1
+script = ExtResource("1_ty45s")
+
+[node name="TextureRect" type="NinePatchRect" parent="." unique_id=1983048518]
+offset_right = 113.0
+offset_bottom = 64.0
+texture = ExtResource("1_qw0r6")
+region_rect = Rect2(336, 79, 24, 24)
+patch_margin_left = 8
+patch_margin_top = 8
+patch_margin_right = 8
+patch_margin_bottom = 8
+
+[node name="GridSlotInventory" type="GridContainer" parent="TextureRect" unique_id=1507983523]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -92.0
+offset_top = -25.0
+offset_right = -6.0
+offset_bottom = 25.0
+grow_horizontal = 0
+grow_vertical = 2
+columns = 5
+
+[node name="Panel1" type="Panel" parent="TextureRect/GridSlotInventory" unique_id=1503530869]
+custom_minimum_size = Vector2(14, 14)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_wsu7u")
+script = ExtResource("2_hj2ta")
+
+[node name="Panel2" type="Panel" parent="TextureRect/GridSlotInventory" unique_id=1621709603]
+custom_minimum_size = Vector2(14, 14)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_wsu7u")
+script = ExtResource("2_hj2ta")
+
+[node name="Panel3" type="Panel" parent="TextureRect/GridSlotInventory" unique_id=1079062529]
+custom_minimum_size = Vector2(14, 14)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_wsu7u")
+script = ExtResource("2_hj2ta")
+
+[node name="Panel4" type="Panel" parent="TextureRect/GridSlotInventory" unique_id=70182552]
+custom_minimum_size = Vector2(14, 14)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_wsu7u")
+script = ExtResource("2_hj2ta")
+
+[node name="Panel5" type="Panel" parent="TextureRect/GridSlotInventory" unique_id=972050241]
+custom_minimum_size = Vector2(14, 14)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_wsu7u")
+script = ExtResource("2_hj2ta")
+
+[node name="Panel6" type="Panel" parent="TextureRect/GridSlotInventory" unique_id=776965410]
+custom_minimum_size = Vector2(14, 14)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_wsu7u")
+script = ExtResource("2_hj2ta")
+
+[node name="Panel7" type="Panel" parent="TextureRect/GridSlotInventory" unique_id=1110408518]
+custom_minimum_size = Vector2(14, 14)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_wsu7u")
+script = ExtResource("2_hj2ta")
+
+[node name="Panel8" type="Panel" parent="TextureRect/GridSlotInventory" unique_id=1773742664]
+custom_minimum_size = Vector2(14, 14)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_wsu7u")
+script = ExtResource("2_hj2ta")
+
+[node name="Panel9" type="Panel" parent="TextureRect/GridSlotInventory" unique_id=1144807135]
+custom_minimum_size = Vector2(14, 14)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_wsu7u")
+script = ExtResource("2_hj2ta")
+
+[node name="Panel10" type="Panel" parent="TextureRect/GridSlotInventory" unique_id=750575859]
+custom_minimum_size = Vector2(14, 14)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_wsu7u")
+script = ExtResource("2_hj2ta")
+
+[node name="Panel11" type="Panel" parent="TextureRect/GridSlotInventory" unique_id=1443854620]
+custom_minimum_size = Vector2(14, 14)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_wsu7u")
+script = ExtResource("2_hj2ta")
+
+[node name="Panel12" type="Panel" parent="TextureRect/GridSlotInventory" unique_id=1799453672]
+custom_minimum_size = Vector2(14, 14)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_wsu7u")
+script = ExtResource("2_hj2ta")
+
+[node name="Panel13" type="Panel" parent="TextureRect/GridSlotInventory" unique_id=1146136925]
+custom_minimum_size = Vector2(14, 14)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_wsu7u")
+script = ExtResource("2_hj2ta")
+
+[node name="Panel14" type="Panel" parent="TextureRect/GridSlotInventory" unique_id=1275943475]
+custom_minimum_size = Vector2(14, 14)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_wsu7u")
+script = ExtResource("2_hj2ta")
+
+[node name="Panel15" type="Panel" parent="TextureRect/GridSlotInventory" unique_id=201004925]
+custom_minimum_size = Vector2(14, 14)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_wsu7u")
+script = ExtResource("2_hj2ta")
+
+[node name="GridContainer" type="GridContainer" parent="TextureRect" unique_id=1786488854]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 6.0
+offset_top = -25.0
+offset_right = 20.0
+offset_bottom = 25.0
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="TextureRect/GridContainer" unique_id=123900272]
+custom_minimum_size = Vector2(14, 14)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_gjvlt")
+
+[node name="Panel2" type="Panel" parent="TextureRect/GridContainer" unique_id=1993172900]
+custom_minimum_size = Vector2(14, 14)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_gjvlt")
+
+[node name="Panel3" type="Panel" parent="TextureRect/GridContainer" unique_id=2102954149]
+custom_minimum_size = Vector2(14, 14)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_gjvlt")

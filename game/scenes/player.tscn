@@ -3,9 +3,10 @@
 [ext_resource type="Script" uid="uid://skafpauthco0" path="res://scriptGD/player.gd" id="1_g2els"]
 [ext_resource type="Texture2D" uid="uid://dajy4jw0uhltl" path="res://sprites/Charactere/perso_correct.png" id="2_qhqgy"]
 [ext_resource type="Shader" uid="uid://y7ml15vp47ax" path="res://scenes/Blur.gdshader" id="3_qhqgy"]
+[ext_resource type="PackedScene" uid="uid://bm2cgj67d1007" path="res://scenes/inventory.tscn" id="4_dqkch"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wsu7u"]
-size = Vector2(66.66667, 127)
+size = Vector2(66.66667, 159.05556)
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_ethd5"]
 shader = ExtResource("3_qhqgy")
@@ -33,13 +34,13 @@ drag_top_margin = 0.07
 drag_right_margin = 0.04
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1257154410]
-position = Vector2(-0.49999976, 0.5)
+position = Vector2(-0.49999976, -3.10625)
 scale = Vector2(0.225, 0.225)
 shape = SubResource("RectangleShape2D_wsu7u")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1151768410]
-position = Vector2(-0.49999976, 0.5)
-scale = Vector2(1.875, 1.611111)
+position = Vector2(-0.49999976, -3)
+scale = Vector2(1.875, 1.9999999)
 texture = ExtResource("2_qhqgy")
 
 [node name="Line2D" type="Line2D" parent="." unique_id=1542241886]
@@ -56,3 +57,6 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
+
+[node name="Node2D" parent="." unique_id=1776002208 instance=ExtResource("4_dqkch")]
+position = Vector2(-54, -93)

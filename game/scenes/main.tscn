@@ -4,11 +4,12 @@
 [ext_resource type="PackedScene" uid="uid://fu7e1hykwktu" path="res://scenes/floor.tscn" id="2_0wfyh"]
 [ext_resource type="PackedScene" uid="uid://b3jc8oqgk2j0a" path="res://scenes/jump_boost.tscn" id="3_sugp2"]
 [ext_resource type="PackedScene" uid="uid://dmxa1ttik7oyy" path="res://scenes/mouse.tscn" id="4_jyhfs"]
+[ext_resource type="PackedScene" uid="uid://2b7uk73sieal" path="res://scenes/hookItem.tscn" id="5_tbgi4"]
 
 [node name="Node2D" type="Node2D" unique_id=656223452]
 
 [node name="player" parent="." unique_id=1732315940 instance=ExtResource("1_o5qli")]
-position = Vector2(342, 243)
+position = Vector2(336, 243)
 
 [node name="floor" parent="." unique_id=451222085 instance=ExtResource("2_0wfyh")]
 position = Vector2(36, 280)
@@ -24,3 +25,6 @@ position = Vector2(174, 245)
 
 [node name="mouse" parent="." unique_id=461206567 instance=ExtResource("4_jyhfs")]
 position = Vector2(233, 168)
+
+[node name="anchorItem" parent="." unique_id=620122092 instance=ExtResource("5_tbgi4")]
+position = Vector2(222, 208)
