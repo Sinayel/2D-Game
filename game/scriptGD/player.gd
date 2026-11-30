@@ -1,84 +1,63 @@
 class_name Player
-
 extends CharacterBody2D
 
 const TILE := 16.0
-const SPEED = 7 * TILE
-const JUMP_VELOCITY = -250.0
-const DOWN_VELOCITY = 100.0
-const JUMP_BOOST = -450.0
-const BOOST_DURATION = 15.0
 
-const GRAVITY := 710.0
-const FALL_GRAVITY := 700.0     # plus forte en descente
-const MAX_FALL_SPEED := 950.0
+const MAX_SPEED := 4.3 * TILE
+const BOOST_SPEED := 18.5 * TILE
+const BOOST_DURATION := 15.0
 
-const MAX_SPEED := 8.0 * TILE
-const SPEED_VELOCITY := 600.0      # vitesse gagnée par seconde quand on appuie
-const FRICTION := 1250.0   # vitesse perdue par seconde quand on lache
+const ACCEL_TIME := 0.2
+const STOP_TIME := 0.25
+const MAX_POINTS := 150
 
-var jump := 0
+const ACCEL_SMOOTH := 8.5   # plus grand = plus réactif
+const STOP_SMOOTH := 6.0     # plus petit = glisse plus longtemps
 
-var jump_force := JUMP_VELOCITY
+var isStoped := true
+
+var RUN := 6 * TILE
+var current_max_speed := MAX_SPEED
 var boost_timer := Timer.new()
-@onready var camera := $Camera2D
 
 @onready var trail: Line2D = $Line2D
-const MAX_POINTS := 150   # ~2.5 secondes de trainee a 60 fps
-
 @onready var vignette: ColorRect = $CanvasLayer/ColorRect
 
-func _process(_delta: float) -> void:
-	# position du perso a l'ecran avec la camera
-	var screen_pos := get_global_transform_with_canvas().origin
-	# ramener entre 0 et 1, comme SCREEN_UV
-	var uv := screen_pos / get_viewport_rect().size
-	vignette.material.set_shader_parameter("center", uv)
-
-func jump_boost() -> void:
-	jump_force = JUMP_BOOST
-	boost_timer.start(BOOST_DURATION)
-	await get_tree().create_timer(3.0).timeout
-	velocity.y = JUMP_VELOCITY
-
 func _ready() -> void:
-	boost_timer.one_shot = true
-	boost_timer.timeout.connect(func(): jump_force = JUMP_VELOCITY)
+	motion_mode = MOTION_MODE_FLOATING
 	trail.top_level = true
-	
+	boost_timer.one_shot = true
+	boost_timer.timeout.connect(func(): current_max_speed = MAX_SPEED)
 	add_child(boost_timer)
 
+func _process(_delta: float) -> void:
+	var screen_pos := get_global_transform_with_canvas().origin
+	var uv := screen_pos / get_viewport_rect().size
+	vignette.material.set_shader_parameter("center", uv)
+	
+	if boost_timer.is_stopped():
+		isStoped = true
+
+func speed_boost() -> void:
+	current_max_speed = BOOST_SPEED
+	boost_timer.start(BOOST_DURATION)
+	isStoped = false
+	
+
 func _physics_process(delta: float) -> void:
-	# Add the gravity.
-	if not is_on_floor():
-		# en Godot, velocity.y > 0 veut dire qu'on descend (l'axe Y pointe vers le bas)
-		var g := FALL_GRAVITY if velocity.y > 0 else GRAVITY
-		velocity.y = min(velocity.y + g * delta, MAX_FALL_SPEED)
+	var direction := Input.get_vector("LEFT", "RIGHT", "UP", "DOWN")
+	var target := direction * current_max_speed
+	var k := ACCEL_SMOOTH if direction != Vector2.ZERO else STOP_SMOOTH
 	
-	if jump == 2 and is_on_floor():
-		jump = 0
+	if Input.is_action_pressed("shift") and isStoped:
+		current_max_speed = RUN
+	elif isStoped:
+		current_max_speed = MAX_SPEED
 
-	# Handle jump.
-	if (Input.is_action_just_pressed("UP") or Input.is_action_just_pressed("ui_accept")) and jump < 2:
-		velocity.y = jump_force
-		jump += 1
-
-	if Input.is_action_just_pressed("DOWN"):
-		if not is_on_floor():
-			velocity.y = DOWN_VELOCITY
-	
-	var direction := Input.get_axis("LEFT", "RIGHT")
-	if direction:
-		velocity.x = move_toward(velocity.x, direction * MAX_SPEED, SPEED_VELOCITY * delta)
-	else:
-		velocity.x = move_toward(velocity.x, 0.0, FRICTION * delta)
+	velocity = velocity.lerp(target, 1.0 - exp(-k * delta))
 
 	move_and_slide()
-	
-	# on efface l'ancienne courbe au début de chaque saut
-	if (Input.is_action_just_pressed("ui_accept") or Input.is_action_just_pressed("UP")):
-		trail.clear_points()
 
 	trail.add_point(global_position)
 	if trail.get_point_count() > MAX_POINTS:
-		trail.remove_point(0)   # on retire le plus vieux point
+		trail.remove_point(0)
