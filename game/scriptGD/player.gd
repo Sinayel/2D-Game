@@ -7,8 +7,6 @@ const MAX_SPEED := 4.3 * TILE
 const BOOST_SPEED := 18.5 * TILE
 const BOOST_DURATION := 15.0
 
-const ACCEL_TIME := 0.2
-const STOP_TIME := 0.25
 const MAX_POINTS := 150
 
 const ACCEL_SMOOTH := 8.5   # plus grand = plus réactif

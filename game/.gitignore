@@ -2,9 +2,6 @@
 .godot/
 /android/
 
-/img/*.import
-/scriptGD/*.uid
-
 # Git files
 .editorconfig
 .gitattributes

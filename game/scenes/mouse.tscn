@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://dmxa1ttik7oyy"]
 
 [ext_resource type="Script" uid="uid://bmntruvg6nvlb" path="res://scriptGD/mouse.gd" id="1_5v7j2"]
-[ext_resource type="Texture2D" uid="uid://c5fajyq7lb26y" path="res://pointer.png" id="2_ouscy"]
+[ext_resource type="Texture2D" uid="uid://c5fajyq7lb26y" path="res://img/pointer.png" id="2_ouscy"]
 
 [sub_resource type="ConvexPolygonShape2D" id="ConvexPolygonShape2D_ouscy"]
-points = PackedVector2Array(-3, 12.5, -12, -12.5, 12, -3.5, 2, 0.5)
+points = PackedVector2Array(-66.666664, 233.33331, -266.66666, -300, 266.66666, -100, 0, -33.333336)
 
 [node name="Area2D" type="AnimatableBody2D" unique_id=135269893]
 script = ExtResource("1_5v7j2")
@@ -15,6 +15,6 @@ scale = Vector2(0.015, 0.015)
 shape = SubResource("ConvexPolygonShape2D_ouscy")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=891184675]
-position = Vector2(1.0000005, 1)
+position = Vector2(1, 1)
 scale = Vector2(0.015, 0.015)
 texture = ExtResource("2_ouscy")
