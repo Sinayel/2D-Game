@@ -7,7 +7,7 @@
 <img src="https://img.shields.io/badge/Monde-semi--ouvert-4C9F70?style=for-the-badge" alt="Monde semi-ouvert">
 <img src="https://img.shields.io/badge/Roadmap-1%2F15-E0A030?style=for-the-badge" alt="Roadmap 1/15">
 </p>
-<p><code>Economie</code> · <code>Farm</code> · <code>PvE</code> · <code>Quêtes</code> · <code>Vue 3/4 2D (fausse isométrique)</code></p>
+<p> <code>Farm</code> · <code>PvE</code> · <code>Quêtes</code> · <code>Vue 3/4 2D (fausse isométrique)</code></p>
 </div>
 
 ---
