@@ -12,7 +12,13 @@ script = ExtResource("1_g2els")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1257154410]
 position = Vector2(0, 0.5)
+scale = Vector2(0.225, 0.225)
 shape = SubResource("RectangleShape2D_wsu7u")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1151768410]
+scale = Vector2(0.225, 0.225)
 texture = ExtResource("1_4flbx")
+
+[node name="Line2D" type="Line2D" parent="." unique_id=1542241886]
+top_level = true
+width = 1.0

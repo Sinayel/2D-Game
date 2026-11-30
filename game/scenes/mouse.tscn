@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://dmxa1ttik7oyy"]
+
+[ext_resource type="Script" uid="uid://bmntruvg6nvlb" path="res://scriptGD/mouse.gd" id="1_5v7j2"]
+[ext_resource type="Texture2D" uid="uid://c5fajyq7lb26y" path="res://pointer.png" id="2_ouscy"]
+
+[sub_resource type="ConvexPolygonShape2D" id="ConvexPolygonShape2D_ouscy"]
+points = PackedVector2Array(-3, 12.5, -12, -12.5, 12, -3.5, 2, 0.5)
+
+[node name="Area2D" type="AnimatableBody2D" unique_id=135269893]
+script = ExtResource("1_5v7j2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1113972737]
+position = Vector2(1, 1.5)
+scale = Vector2(0.015, 0.015)
+shape = SubResource("ConvexPolygonShape2D_ouscy")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=891184675]
+position = Vector2(1.0000005, 1)
+scale = Vector2(0.015, 0.015)
+texture = ExtResource("2_ouscy")

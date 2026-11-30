@@ -2,14 +2,26 @@ class_name Player
 
 extends CharacterBody2D
 
-const SPEED = 300.0
-const JUMP_VELOCITY = -400.0
-const DOWN_VELOCITY = 400.0
-const JUMP_BOOST = -700.0
+const TILE := 16.0
+const SPEED = 7 * TILE
+const JUMP_VELOCITY = -250.0
+const DOWN_VELOCITY = 100.0
+const JUMP_BOOST = -450.0
 const BOOST_DURATION = 3.0
+
+const GRAVITY := 710.0
+const FALL_GRAVITY := 700.0     # plus forte en descente
+const MAX_FALL_SPEED := 950.0
+
+const MAX_SPEED := 8.0 * TILE
+const SPEED_VELOCITY := 600.0      # vitesse gagnée par seconde quand on appuie
+const FRICTION := 1050.0   # vitesse perdue par seconde quand on lâche
 
 var jump_force := JUMP_VELOCITY
 var boost_timer := Timer.new()
+
+@onready var trail: Line2D = $Line2D
+const MAX_POINTS := 300   # ~5 secondes de traînée à 60 fps
 
 func jump_boost() -> void:
 	jump_force = JUMP_BOOST
@@ -20,16 +32,20 @@ func jump_boost() -> void:
 func _ready() -> void:
 	boost_timer.one_shot = true
 	boost_timer.timeout.connect(func(): jump_force = JUMP_VELOCITY)
+	trail.top_level = true
+	
 	add_child(boost_timer)
 
 func _physics_process(delta: float) -> void:
 	# Add the gravity.
 	if not is_on_floor():
-		velocity += get_gravity() * delta
+		# en Godot, velocity.y > 0 veut dire qu'on descend (l'axe Y pointe vers le bas)
+		var g := FALL_GRAVITY if velocity.y > 0 else GRAVITY
+		velocity.y = min(velocity.y + g * delta, MAX_FALL_SPEED)
 
 	# Handle jump.
 	if (Input.is_action_just_pressed("UP") or Input.is_action_just_pressed("ui_accept")) and is_on_floor():
-		velocity.y = jump_force
+		velocity.y = JUMP_VELOCITY
 
 	if Input.is_action_just_pressed("DOWN"):
 		if not is_on_floor():
@@ -38,8 +54,16 @@ func _physics_process(delta: float) -> void:
 	# As good practice, you should replace UI actions with custom gameplay actions.
 	var direction := Input.get_axis("LEFT", "RIGHT")
 	if direction:
-		velocity.x = direction * SPEED
+		velocity.x = move_toward(velocity.x, direction * MAX_SPEED, SPEED_VELOCITY * delta)
 	else:
-		velocity.x = move_toward(velocity.x, 0, SPEED)
+		velocity.x = move_toward(velocity.x, 0.0, FRICTION * delta)
 
 	move_and_slide()
+	
+	# on efface l'ancienne courbe au début de chaque saut
+	if (Input.is_action_just_pressed("ui_accept") or Input.is_action_just_pressed("UP")):
+		trail.clear_points()
+
+	trail.add_point(global_position)
+	if trail.get_point_count() > MAX_POINTS:
+		trail.remove_point(0)   # on retire le plus vieux point
