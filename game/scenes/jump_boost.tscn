@@ -1,20 +1,20 @@
 [gd_scene format=3 uid="uid://b3jc8oqgk2j0a"]
 
 [ext_resource type="Script" uid="uid://barhcrfunlxda" path="res://scriptGD/jumpBoost.gd" id="1_7suac"]
-[ext_resource type="Texture2D" uid="uid://pbrw6oourr7c" path="res://icon.svg" id="2_7knhk"]
+[ext_resource type="Texture2D" uid="uid://dk1ve17fytrxa" path="res://sprites/Items/banane.png" id="2_7suac"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wsu7u"]
-size = Vector2(99.999985, 99.999985)
+size = Vector2(59.999992, 59.99999)
 
 [node name="Node2D" type="Area2D" unique_id=1097892751]
 script = ExtResource("1_7suac")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1188365486]
-position = Vector2(16, 10)
-scale = Vector2(0.2, 0.2)
-texture = ExtResource("2_7knhk")
+position = Vector2(20.15, 5.8)
+scale = Vector2(0.6882352, 0.72499996)
+texture = ExtResource("2_7suac")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2000575260]
-position = Vector2(16, 10)
+position = Vector2(20, 6)
 scale = Vector2(0.2, 0.2)
 shape = SubResource("RectangleShape2D_wsu7u")

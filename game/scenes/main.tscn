@@ -8,7 +8,7 @@
 [node name="Node2D" type="Node2D" unique_id=656223452]
 
 [node name="player" parent="." unique_id=1732315940 instance=ExtResource("1_o5qli")]
-position = Vector2(364, 238)
+position = Vector2(342, 243)
 
 [node name="floor" parent="." unique_id=451222085 instance=ExtResource("2_0wfyh")]
 position = Vector2(36, 280)
@@ -20,7 +20,7 @@ position = Vector2(-374, 248)
 position = Vector2(377, 193)
 
 [node name="jumpBoost" parent="." unique_id=1097892751 instance=ExtResource("3_sugp2")]
-position = Vector2(180, 233)
+position = Vector2(174, 245)
 
-[node name="Node2D" parent="." unique_id=461206567 instance=ExtResource("4_jyhfs")]
+[node name="mouse" parent="." unique_id=461206567 instance=ExtResource("4_jyhfs")]
 position = Vector2(233, 168)

@@ -7,7 +7,7 @@ const SPEED = 7 * TILE
 const JUMP_VELOCITY = -250.0
 const DOWN_VELOCITY = 100.0
 const JUMP_BOOST = -450.0
-const BOOST_DURATION = 3.0
+const BOOST_DURATION = 15.0
 
 const GRAVITY := 710.0
 const FALL_GRAVITY := 700.0     # plus forte en descente
@@ -15,19 +15,29 @@ const MAX_FALL_SPEED := 950.0
 
 const MAX_SPEED := 8.0 * TILE
 const SPEED_VELOCITY := 600.0      # vitesse gagnée par seconde quand on appuie
-const FRICTION := 1050.0   # vitesse perdue par seconde quand on lâche
+const FRICTION := 1050.0   # vitesse perdue par seconde quand on lache
 
 var jump_force := JUMP_VELOCITY
 var boost_timer := Timer.new()
+@onready var camera := $Camera2D
 
 @onready var trail: Line2D = $Line2D
-const MAX_POINTS := 300   # ~5 secondes de traînée à 60 fps
+const MAX_POINTS := 150   # ~2.5 secondes de trainee a 60 fps
+
+@onready var vignette: ColorRect = $CanvasLayer/ColorRect
+
+func _process(_delta: float) -> void:
+	# position du perso a l'ecran avec la camera
+	var screen_pos := get_global_transform_with_canvas().origin
+	# ramener entre 0 et 1, comme SCREEN_UV
+	var uv := screen_pos / get_viewport_rect().size
+	vignette.material.set_shader_parameter("center", uv)
 
 func jump_boost() -> void:
 	jump_force = JUMP_BOOST
 	boost_timer.start(BOOST_DURATION)
-	# await get_tree().create_timer(3.0).timeout
-	# velocity.y = JUMP_VELOCITY
+	await get_tree().create_timer(3.0).timeout
+	velocity.y = JUMP_VELOCITY
 
 func _ready() -> void:
 	boost_timer.one_shot = true
@@ -45,7 +55,7 @@ func _physics_process(delta: float) -> void:
 
 	# Handle jump.
 	if (Input.is_action_just_pressed("UP") or Input.is_action_just_pressed("ui_accept")) and is_on_floor():
-		velocity.y = JUMP_VELOCITY
+		velocity.y = jump_force
 
 	if Input.is_action_just_pressed("DOWN"):
 		if not is_on_floor():

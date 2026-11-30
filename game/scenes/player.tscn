@@ -1,24 +1,58 @@
 [gd_scene format=3 uid="uid://dahb3k6tp3m6g"]
 
-[ext_resource type="Texture2D" uid="uid://pbrw6oourr7c" path="res://icon.svg" id="1_4flbx"]
 [ext_resource type="Script" uid="uid://skafpauthco0" path="res://scriptGD/player.gd" id="1_g2els"]
+[ext_resource type="Texture2D" uid="uid://dajy4jw0uhltl" path="res://sprites/Charactere/perso_correct.png" id="2_qhqgy"]
+[ext_resource type="Shader" uid="uid://y7ml15vp47ax" path="res://scenes/Blur.gdshader" id="3_qhqgy"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wsu7u"]
-size = Vector2(128, 127)
+size = Vector2(66.66667, 127)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ethd5"]
+shader = ExtResource("3_qhqgy")
+shader_parameter/center = Vector2(0.5, 0.5)
+shader_parameter/inner_radius = 0.35
+shader_parameter/outer_radius = 1.0
+shader_parameter/blur_strength = 0.634000030115
+shader_parameter/darkness = 0.3250000154375
+shader_parameter/oval = 1.3
+shader_parameter/flicker_speed = 3.0
+shader_parameter/flicker_amount = 0.02
+shader_parameter/wobble_amount = 0.015
 
 [node name="Sprite2D" type="CharacterBody2D" unique_id=1732315940]
 position = Vector2(-1, 0)
 script = ExtResource("1_g2els")
 
+[node name="Camera2D" type="Camera2D" parent="." unique_id=932907885]
+position = Vector2(1, 0)
+position_smoothing_enabled = true
+drag_horizontal_enabled = true
+drag_vertical_enabled = true
+drag_left_margin = 0.04
+drag_top_margin = 0.07
+drag_right_margin = 0.04
+
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1257154410]
-position = Vector2(0, 0.5)
+position = Vector2(-0.49999976, 0.5)
 scale = Vector2(0.225, 0.225)
 shape = SubResource("RectangleShape2D_wsu7u")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1151768410]
-scale = Vector2(0.225, 0.225)
-texture = ExtResource("1_4flbx")
+position = Vector2(-0.49999976, 0.5)
+scale = Vector2(1.875, 1.611111)
+texture = ExtResource("2_qhqgy")
 
 [node name="Line2D" type="Line2D" parent="." unique_id=1542241886]
 top_level = true
 width = 1.0
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1055818203]
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=108341828]
+material = SubResource("ShaderMaterial_ethd5")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
