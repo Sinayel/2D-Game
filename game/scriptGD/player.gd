@@ -15,7 +15,9 @@ const MAX_FALL_SPEED := 950.0
 
 const MAX_SPEED := 8.0 * TILE
 const SPEED_VELOCITY := 600.0      # vitesse gagnée par seconde quand on appuie
-const FRICTION := 1050.0   # vitesse perdue par seconde quand on lache
+const FRICTION := 1250.0   # vitesse perdue par seconde quand on lache
+
+var jump := 0
 
 var jump_force := JUMP_VELOCITY
 var boost_timer := Timer.new()
@@ -52,16 +54,19 @@ func _physics_process(delta: float) -> void:
 		# en Godot, velocity.y > 0 veut dire qu'on descend (l'axe Y pointe vers le bas)
 		var g := FALL_GRAVITY if velocity.y > 0 else GRAVITY
 		velocity.y = min(velocity.y + g * delta, MAX_FALL_SPEED)
+	
+	if jump == 2 and is_on_floor():
+		jump = 0
 
 	# Handle jump.
-	if (Input.is_action_just_pressed("UP") or Input.is_action_just_pressed("ui_accept")) and is_on_floor():
+	if (Input.is_action_just_pressed("UP") or Input.is_action_just_pressed("ui_accept")) and jump < 2:
 		velocity.y = jump_force
+		jump += 1
 
 	if Input.is_action_just_pressed("DOWN"):
 		if not is_on_floor():
 			velocity.y = DOWN_VELOCITY
-	# Get the input direction and handle the movement/deceleration.
-	# As good practice, you should replace UI actions with custom gameplay actions.
+	
 	var direction := Input.get_axis("LEFT", "RIGHT")
 	if direction:
 		velocity.x = move_toward(velocity.x, direction * MAX_SPEED, SPEED_VELOCITY * delta)
