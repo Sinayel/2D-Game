@@ -5,7 +5,7 @@
 <img src="https://img.shields.io/badge/Godot-2D-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" alt="Godot 2D">
 <img src="https://img.shields.io/badge/Vue-3%2F4-8E6BBF?style=for-the-badge" alt="Vue 3/4">
 <img src="https://img.shields.io/badge/Monde-semi--ouvert-4C9F70?style=for-the-badge" alt="Monde semi-ouvert">
-<img src="https://img.shields.io/badge/Roadmap-1%2F15-E0A030?style=for-the-badge" alt="Roadmap 1/15">
+<img src="https://img.shields.io/badge/Roadmap-5%2F16-E0A030?style=for-the-badge" alt="Roadmap 5/16">
 </p>
 <p> <code>Farm</code> · <code>PvE</code> · <code>Quêtes</code> · <code>Vue 3/4 2D (fausse isométrique)</code></p>
 </div>
@@ -110,7 +110,7 @@ Tous les détails du gameplay design sont [ici](<Gameplay design.md>).
 
 ## 🗺️ Roadmap
 
-`████░░░░░░░░░░░` **4 / 15**
+`█████░░░░░░░░░░░` **5 / 16**
 
 - [x] **Player**, mouvement and collision
 - [X] Faire les **sprites** du joueur, map, objet
