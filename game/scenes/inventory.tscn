@@ -134,7 +134,7 @@ layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxTexture_wsu7u")
 script = ExtResource("2_hj2ta")
 
-[node name="GridContainer" type="GridContainer" parent="TextureRect" unique_id=1786488854]
+[node name="GridSlotStuff" type="GridContainer" parent="TextureRect" unique_id=1786488854]
 layout_mode = 1
 anchors_preset = 4
 anchor_top = 0.5
@@ -145,17 +145,17 @@ offset_right = 20.0
 offset_bottom = 25.0
 grow_vertical = 2
 
-[node name="Panel" type="Panel" parent="TextureRect/GridContainer" unique_id=123900272]
+[node name="Panel" type="Panel" parent="TextureRect/GridSlotStuff" unique_id=123900272]
 custom_minimum_size = Vector2(14, 14)
 layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxTexture_gjvlt")
 
-[node name="Panel2" type="Panel" parent="TextureRect/GridContainer" unique_id=1993172900]
+[node name="Panel2" type="Panel" parent="TextureRect/GridSlotStuff" unique_id=1993172900]
 custom_minimum_size = Vector2(14, 14)
 layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxTexture_gjvlt")
 
-[node name="Panel3" type="Panel" parent="TextureRect/GridContainer" unique_id=2102954149]
+[node name="Panel3" type="Panel" parent="TextureRect/GridSlotStuff" unique_id=2102954149]
 custom_minimum_size = Vector2(14, 14)
 layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxTexture_gjvlt")

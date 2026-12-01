@@ -60,9 +60,9 @@ func _physics_process(delta: float) -> void:
 
 	move_and_slide()
 
-	trail.add_point(global_position)
-	if trail.get_point_count() > MAX_POINTS:
-		trail.remove_point(0)
+	#trail.add_point(global_position)
+	#if trail.get_point_count() > MAX_POINTS:
+		#trail.remove_point(0)
 
 func update_anim(direction: Vector2) -> void:
 	var moving := direction != Vector2.ZERO

@@ -24,6 +24,15 @@ Des quêtes sont **données** par les **PNJ** pour suivre la **quête principale
 > - ✋ Elle peut servir à **grab** et **récupérer** des objets
 > - 🚪 Elle peut **débloquer** des **passages bloqués**
 
+![Presentation](img/presentation-jeu-2d.gif)
+\
+*(Inventaire basique)*
+
+![Marche longue personnage](img/marche-longue.gif)
+\
+*(Marche/sprint et collecte d'un objet)*
+
+
 ## 🔁 Qu'est-ce que le joueur fait 80 % du temps ?
 
 Il fait la **quête principale** en suivant les quêtes données par les PNJ, ou il **améliore ses métiers**.

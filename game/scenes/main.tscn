@@ -12,6 +12,7 @@
 [ext_resource type="Texture2D" uid="uid://dh2ymmhsvsrhc" path="res://sprites/Farm RPG FREE 16x16 - Tiny Asset Pack/Objects/Spring Crops.png" id="6_jbj1t"]
 [ext_resource type="Texture2D" uid="uid://jf2o4ubfc6a5" path="res://sprites/Farm RPG FREE 16x16 - Tiny Asset Pack/Objects/Fence's copiar.png" id="7_muem4"]
 [ext_resource type="Texture2D" uid="uid://b6r0lbiwmocqh" path="res://sprites/Farm RPG FREE 16x16 - Tiny Asset Pack/Objects/chest.png" id="8_dp3eg"]
+[ext_resource type="PackedScene" uid="uid://b8os5frybo44y" path="res://scenes/string_item_collect.tscn" id="13_trceg"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tefeu"]
 texture = ExtResource("1_tbgi4")
@@ -260,7 +261,7 @@ sources/5 = SubResource("TileSetAtlasSource_pm3ni")
 sources/6 = SubResource("TileSetAtlasSource_y6deb")
 sources/7 = SubResource("TileSetAtlasSource_og1vs")
 
-[node name="Node2D" type="TileMap" unique_id=1933314075]
+[node name="Map" type="TileMap" unique_id=1933314075]
 tile_set = SubResource("TileSet_wsu7u")
 format = 2
 layer_0/name = "Ground"
@@ -281,3 +282,6 @@ position = Vector2(318, 133)
 
 [node name="anchorItem" parent="." unique_id=620122092 instance=ExtResource("5_tbgi4")]
 position = Vector2(222, 208)
+
+[node name="stringItemCollect" parent="." unique_id=899745461 instance=ExtResource("13_trceg")]
+position = Vector2(444, 246)

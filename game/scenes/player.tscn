@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://skafpauthco0" path="res://scriptsGD/player.gd" id="1_g2els"]
 [ext_resource type="Shader" uid="uid://y7ml15vp47ax" path="res://shaders/Blur.gdshader" id="3_qhqgy"]
 [ext_resource type="PackedScene" uid="uid://bm2cgj67d1007" path="res://scenes/inventory.tscn" id="4_dqkch"]
-[ext_resource type="SpriteFrames" path="res://sprites/Charactere/Petit_perso_attck-part.tres" id="4_qlg0r"]
+[ext_resource type="SpriteFrames" uid="uid://c68k56om6a7d6" path="res://sprites/Charactere/Petit_perso_attck-part.tres" id="4_qlg0r"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wsu7u"]
 size = Vector2(66.66667, 102.22222)
@@ -43,8 +43,10 @@ top_level = true
 width = 1.0
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1055818203]
+visible = false
 
 [node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=108341828]
+visible = false
 material = SubResource("ShaderMaterial_ethd5")
 anchors_preset = 15
 anchor_right = 1.0

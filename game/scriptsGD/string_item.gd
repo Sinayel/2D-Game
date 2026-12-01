@@ -16,4 +16,5 @@ func _ready():
 		$TextureRect.texture = load("res://sprites/Items/fishing_line.png")
 	else:
 		item_name = "banane"
+
 		$TextureRect.texture = load("res://sprites/Items/banane.png")
