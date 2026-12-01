@@ -113,12 +113,12 @@ Tous les détails du gameplay design sont [ici](<Gameplay design.md>).
 `█░░░░░░░░░░░░░░` **1 / 15**
 
 - [x] **Player**, mouvement and collision
-- [ ] Faire les **sprites** du joueur, map, objet
-- [ ] Ajouter un **inventaire** 4 Hauteur x 3 Longueur
+- [X] Faire les **sprites** du joueur, map, objet
+- [X] Ajouter un **inventaire** 4 Hauteur x 3 Longueur
 - [ ] Ajouter un **système de stockage**
 - [ ] Ajouter un système de **nourriture, vie, stamina**
 - [ ] Ajouter des **objets interactibles** (*porte, volets, canne à pêche*)
-- [ ] Ajouter les **animations du player** (*en action, IDLE, au combat, ramasser/utiliser un objet*)
+- [X] ~Ajouter les **animations du player** (*en action, IDLE, au combat, ramasser/utiliser un objet*)
 - [ ] Ajouter un **PNJ** avec des *quêtes, récompenses, trade*
 - [ ] Ajouter la **souris** "plateforme" (*obstacle qui s'accroche/suit le curseur, grab des objets, débloquer des passages*)
 - [ ] Ajouter les **métiers** (*minage, bûcheronnage, pêche*) avec **XP** et niveaux
