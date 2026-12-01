@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://dahb3k6tp3m6g"]
 
 [ext_resource type="Script" uid="uid://skafpauthco0" path="res://scriptsGD/player.gd" id="1_g2els"]
-[ext_resource type="Texture2D" uid="uid://dajy4jw0uhltl" path="res://sprites/Charactere/perso_correct.png" id="2_qhqgy"]
+[ext_resource type="Texture2D" uid="uid://c1i8ysc7q3mji" path="res://sprites/Sunnyside_World_ASSET_PACK_V2.1/Sunnyside_World_ASSET_PACK_V2.1/Sunnyside_World_Assets/Characters/Human/IDLE/base_idle_strip9.png" id="2_dqkch"]
 [ext_resource type="Shader" uid="uid://y7ml15vp47ax" path="res://shaders/Blur.gdshader" id="3_qhqgy"]
 [ext_resource type="PackedScene" uid="uid://bm2cgj67d1007" path="res://scenes/inventory.tscn" id="4_dqkch"]
 
@@ -41,7 +41,7 @@ shape = SubResource("RectangleShape2D_wsu7u")
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1151768410]
 position = Vector2(-0.49999976, -3)
 scale = Vector2(1.875, 1.9999999)
-texture = ExtResource("2_qhqgy")
+texture = ExtResource("2_dqkch")
 
 [node name="Line2D" type="Line2D" parent="." unique_id=1542241886]
 top_level = true
@@ -58,5 +58,6 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="Node2D" parent="." unique_id=1776002208 instance=ExtResource("4_dqkch")]
+[node name="Inventory" parent="." unique_id=1776002208 instance=ExtResource("4_dqkch")]
+visible = false
 position = Vector2(-54, -93)
