@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://dahb3k6tp3m6g"]
 
-[ext_resource type="Script" uid="uid://skafpauthco0" path="res://scriptGD/player.gd" id="1_g2els"]
+[ext_resource type="Script" uid="uid://skafpauthco0" path="res://scriptsGD/player.gd" id="1_g2els"]
 [ext_resource type="Texture2D" uid="uid://dajy4jw0uhltl" path="res://sprites/Charactere/perso_correct.png" id="2_qhqgy"]
-[ext_resource type="Shader" uid="uid://y7ml15vp47ax" path="res://scenes/Blur.gdshader" id="3_qhqgy"]
+[ext_resource type="Shader" uid="uid://y7ml15vp47ax" path="res://shaders/Blur.gdshader" id="3_qhqgy"]
 [ext_resource type="PackedScene" uid="uid://bm2cgj67d1007" path="res://scenes/inventory.tscn" id="4_dqkch"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wsu7u"]

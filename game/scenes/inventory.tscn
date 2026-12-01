@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://bm2cgj67d1007"]
 
 [ext_resource type="Texture2D" uid="uid://bs1d1q872wvob" path="res://sprites/Inventory/Sample-InventorySlotsSet.png" id="1_qw0r6"]
-[ext_resource type="Script" uid="uid://beqi4fx7t0stk" path="res://scriptGD/inventory.gd" id="1_ty45s"]
-[ext_resource type="Script" uid="uid://dfnlcl85wyal1" path="res://scriptGD/Slot.gd" id="2_hj2ta"]
+[ext_resource type="Script" uid="uid://beqi4fx7t0stk" path="res://scriptsGD/inventory.gd" id="1_ty45s"]
+[ext_resource type="Script" uid="uid://dfnlcl85wyal1" path="res://scriptsGD/Slot.gd" id="2_hj2ta"]
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_hj2ta"]
 load_path = "res://.godot/imported/Sample-InventorySlotsSet.png-76859b2319e1321e3b18efe8cf131876.ctex"

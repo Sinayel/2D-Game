@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://dmxa1ttik7oyy"]
 
-[ext_resource type="Script" uid="uid://bmntruvg6nvlb" path="res://scriptGD/mouse.gd" id="1_5v7j2"]
-[ext_resource type="Texture2D" uid="uid://c5fajyq7lb26y" path="res://img/pointer.png" id="2_ouscy"]
+[ext_resource type="Script" uid="uid://bmntruvg6nvlb" path="res://scriptsGD/mouse.gd" id="1_5v7j2"]
+[ext_resource type="Texture2D" uid="uid://c5fajyq7lb26y" path="res://sprites/Charactere/pointer.png" id="2_ouscy"]
 
 [sub_resource type="ConvexPolygonShape2D" id="ConvexPolygonShape2D_ouscy"]
 points = PackedVector2Array(-66.666664, 233.33331, -266.66666, -300, 266.66666, -100, 0, -33.333336)

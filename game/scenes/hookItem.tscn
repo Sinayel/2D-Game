@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://2b7uk73sieal"]
 
-[ext_resource type="Script" uid="uid://disvoulp0ftbf" path="res://scriptGD/hook.gd" id="1_qmyow"]
+[ext_resource type="Script" uid="uid://disvoulp0ftbf" path="res://scriptsGD/hook.gd" id="1_qmyow"]
 [ext_resource type="Texture2D" uid="uid://c7upt8epuw1rp" path="res://sprites/Items/fishing_hook_2.png" id="2_gs7f2"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wsu7u"]
