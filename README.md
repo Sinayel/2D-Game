@@ -24,11 +24,11 @@ Des quêtes sont **données** par les **PNJ** pour suivre la **quête principale
 > - ✋ Elle peut servir à **grab** et **récupérer** des objets
 > - 🚪 Elle peut **débloquer** des **passages bloqués**
 
-![Presentation](img/presentation-jeu-2d.gif)
+![Presentation](img/inventaire.gif)
 \
 *(Inventaire basique)*
 
-![Marche longue personnage](img/marche-longue.gif)
+![Marche longue personnage](img/marche-ok.gif)
 \
 *(Marche/sprint et collecte d'un objet)*
 
@@ -116,6 +116,7 @@ Tous les détails du gameplay design sont [ici](<Gameplay design.md>).
 - [X] Faire les **sprites** du joueur, map, objet
 - [X] Ajouter un **inventaire** 4 Hauteur x 3 Longueur
 - [X] ~Ajouter les **animations du player** (*en action, IDLE, au combat, ramasser/utiliser un objet*)
+- [X] Ajouter un **shader personnaliser** qui *blur autour du perso* mais qui le *suis en meme temps* avec un effet un peu de flamme sur le inner du shader 
 - [ ] Ajouter la **souris** "plateforme" (*obstacle qui s'accroche/suit le curseur, grab des objets, débloquer des passages*)
 - [ ] Ajouter un **système de stockage**
 - [ ] Ajouter un système de **nourriture, vie, stamina**
