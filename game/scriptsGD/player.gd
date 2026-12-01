@@ -12,6 +12,9 @@ const MAX_POINTS := 150
 const ACCEL_SMOOTH := 8.5   # plus grand = plus réactif
 const STOP_SMOOTH := 6.0     # plus petit = glisse plus longtemps
 
+@onready var ANIMATED_SPRITE := $AnimatedSprite2D
+var last_dir := "front"
+
 var isStoped := true
 
 var RUN := 6 * TILE
@@ -40,12 +43,13 @@ func speed_boost() -> void:
 	current_max_speed = BOOST_SPEED
 	boost_timer.start(BOOST_DURATION)
 	isStoped = false
-	
 
 func _physics_process(delta: float) -> void:
 	var direction := Input.get_vector("LEFT", "RIGHT", "UP", "DOWN")
 	var target := direction * current_max_speed
 	var k := ACCEL_SMOOTH if direction != Vector2.ZERO else STOP_SMOOTH
+	
+	update_anim(direction)
 	
 	if Input.is_action_pressed("shift") and isStoped:
 		current_max_speed = RUN
@@ -59,3 +63,15 @@ func _physics_process(delta: float) -> void:
 	trail.add_point(global_position)
 	if trail.get_point_count() > MAX_POINTS:
 		trail.remove_point(0)
+
+func update_anim(direction: Vector2) -> void:
+	var moving := direction != Vector2.ZERO
+	if moving:
+		if abs(direction.x) > abs(direction.y):
+			last_dir = "left"
+			ANIMATED_SPRITE.flip_h = direction.x > 0   # droite = gauche en miroir
+		else:
+			ANIMATED_SPRITE.flip_h = false
+			last_dir = "front" if direction.y > 0 else "back"
+	var state := "walk" if moving else "idle"
+	ANIMATED_SPRITE.play(state + "_" + last_dir)

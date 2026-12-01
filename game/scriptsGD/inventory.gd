@@ -1,5 +1,10 @@
 extends Node2D
 
+const MOUSE_OFFSET := Vector2.ZERO
+
+func follow_mouse(item) -> void:
+	item.position = get_local_mouse_position() - item.size / 2
+
 const SlotClass = preload("res://scriptsGD/Slot.gd")
 @onready var inventory_slots = $TextureRect/GridSlotInventory
 var holding_item = null
@@ -28,7 +33,7 @@ func pick_from_slot(slot):
 	add_child(item)
 	item.set_anchors_preset(Control.PRESET_TOP_LEFT)
 	item.size = slot.size
-	item.global_position = get_global_mouse_position() - item.size / 2
+	follow_mouse(item)
 	return item
 
 func put_into_slot(item, slot):
@@ -55,6 +60,5 @@ func left_click_same_item(slot):
 func _input(event):
 	if event.is_action_pressed("inventory"):
 		visible = !visible
-		
 	if holding_item:
-		holding_item.global_position = get_global_mouse_position() - holding_item.size / 2
+		follow_mouse(holding_item)

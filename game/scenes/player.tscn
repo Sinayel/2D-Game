@@ -1,12 +1,12 @@
 [gd_scene format=3 uid="uid://dahb3k6tp3m6g"]
 
 [ext_resource type="Script" uid="uid://skafpauthco0" path="res://scriptsGD/player.gd" id="1_g2els"]
-[ext_resource type="Texture2D" uid="uid://c1i8ysc7q3mji" path="res://sprites/Sunnyside_World_ASSET_PACK_V2.1/Sunnyside_World_ASSET_PACK_V2.1/Sunnyside_World_Assets/Characters/Human/IDLE/base_idle_strip9.png" id="2_dqkch"]
 [ext_resource type="Shader" uid="uid://y7ml15vp47ax" path="res://shaders/Blur.gdshader" id="3_qhqgy"]
 [ext_resource type="PackedScene" uid="uid://bm2cgj67d1007" path="res://scenes/inventory.tscn" id="4_dqkch"]
+[ext_resource type="SpriteFrames" path="res://sprites/Charactere/Petit perso.tres" id="4_qlg0r"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wsu7u"]
-size = Vector2(66.66667, 159.05556)
+size = Vector2(66.66667, 102.22222)
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_ethd5"]
 shader = ExtResource("3_qhqgy")
@@ -34,14 +34,9 @@ drag_top_margin = 0.07
 drag_right_margin = 0.04
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1257154410]
-position = Vector2(-0.49999976, -3.10625)
+position = Vector2(-0.49999976, 2.5)
 scale = Vector2(0.225, 0.225)
 shape = SubResource("RectangleShape2D_wsu7u")
-
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1151768410]
-position = Vector2(-0.49999976, -3)
-scale = Vector2(1.875, 1.9999999)
-texture = ExtResource("2_dqkch")
 
 [node name="Line2D" type="Line2D" parent="." unique_id=1542241886]
 top_level = true
@@ -61,3 +56,8 @@ mouse_filter = 2
 [node name="Inventory" parent="." unique_id=1776002208 instance=ExtResource("4_dqkch")]
 visible = false
 position = Vector2(-54, -93)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=107398431]
+sprite_frames = ExtResource("4_qlg0r")
+animation = &"idle"
+frame_progress = 0.54622966

@@ -6,7 +6,7 @@
 [sub_resource type="ConvexPolygonShape2D" id="ConvexPolygonShape2D_ouscy"]
 points = PackedVector2Array(-66.666664, 233.33331, -266.66666, -300, 266.66666, -100, 0, -33.333336)
 
-[node name="Area2D" type="AnimatableBody2D" unique_id=135269893]
+[node name="Area2D" type="Area2D" unique_id=2026124991]
 z_index = 2
 script = ExtResource("1_5v7j2")
 
