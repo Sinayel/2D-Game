@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cg2ehqclt2p2v"]
 
-[ext_resource type="Script" uid="uid://dlcyqr2usr7i5" path="res://scriptsGD/string_item.gd" id="1_3oftl"]
+[ext_resource type="Script" uid="uid://dlcyqr2usr7i5" path="res://scriptsGD/items/string_item.gd" id="1_3oftl"]
 
 [node name="stringItem" type="Control" unique_id=622275772]
 z_index = 1

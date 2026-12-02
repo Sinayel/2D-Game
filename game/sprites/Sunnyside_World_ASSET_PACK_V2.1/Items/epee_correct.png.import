@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://drms41pkwyrjj"
-path="res://.godot/imported/epee_correct.png-9f6a06d19301e07569092f481219664c.ctex"
+path="res://.godot/imported/epee_correct.png-a9d96df88aab45e437ff9d5cc290bcce.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/Items/epee_correct.png"
-dest_files=["res://.godot/imported/epee_correct.png-9f6a06d19301e07569092f481219664c.ctex"]
+source_file="res://sprites/Sunnyside_World_ASSET_PACK_V2.1/Items/epee_correct.png"
+dest_files=["res://.godot/imported/epee_correct.png-a9d96df88aab45e437ff9d5cc290bcce.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c7upt8epuw1rp"
-path="res://.godot/imported/fishing_hook_2.png-ae72278bb52e35478648685aca6ac52e.ctex"
+uid="uid://cppvkwoc4bqqt"
+path="res://.godot/imported/fishing_boots.png-7682818c4504dbf0fb0e96c72ae1dca8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/Items/fishing_hook_2.png"
-dest_files=["res://.godot/imported/fishing_hook_2.png-ae72278bb52e35478648685aca6ac52e.ctex"]
+source_file="res://sprites/Sunnyside_World_ASSET_PACK_V2.1/Items/fishing_boots.png"
+dest_files=["res://.godot/imported/fishing_boots.png-7682818c4504dbf0fb0e96c72ae1dca8.ctex"]
 
 [params]
 

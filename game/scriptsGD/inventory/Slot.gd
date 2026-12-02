@@ -1,6 +1,6 @@
 extends Panel
 
-const ItemScene = preload("res://scenes/string_item.tscn")
+const ItemScene = preload("res://scenes/items/string_item.tscn")
 var item = null
 
 func _ready():

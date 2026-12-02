@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://b3jc8oqgk2j0a"]
 
-[ext_resource type="Script" uid="uid://barhcrfunlxda" path="res://scriptsGD/speedBoost.gd" id="1_7suac"]
-[ext_resource type="Texture2D" uid="uid://dk1ve17fytrxa" path="res://sprites/Items/banane.png" id="2_7suac"]
+[ext_resource type="Script" uid="uid://barhcrfunlxda" path="res://scriptsGD/items/speedBoost.gd" id="1_7suac"]
+[ext_resource type="Texture2D" uid="uid://dk1ve17fytrxa" path="res://sprites/Sunnyside_World_ASSET_PACK_V2.1/Items/banane.png" id="2_7suac"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wsu7u"]
 size = Vector2(59.999992, 59.99999)

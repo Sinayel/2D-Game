@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://2b7uk73sieal"]
 
-[ext_resource type="Script" uid="uid://disvoulp0ftbf" path="res://scriptsGD/hook.gd" id="1_qmyow"]
-[ext_resource type="Texture2D" uid="uid://c7upt8epuw1rp" path="res://sprites/Items/fishing_hook_2.png" id="2_gs7f2"]
+[ext_resource type="Script" uid="uid://disvoulp0ftbf" path="res://scriptsGD/items/hook.gd" id="1_qmyow"]
+[ext_resource type="Texture2D" uid="uid://c7upt8epuw1rp" path="res://sprites/Sunnyside_World_ASSET_PACK_V2.1/Items/fishing_hook_2.png" id="2_gs7f2"]
 
 [node name="Area2D" type="Area2D" unique_id=620122092]
 script = ExtResource("1_qmyow")

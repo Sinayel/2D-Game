@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cppvkwoc4bqqt"
-path="res://.godot/imported/fishing_boots.png-4334e2fb64f79dc51899f6046c7cfd9f.ctex"
+uid="uid://x14y2yjhyu1g"
+path="res://.godot/imported/escalier_topdown_maison.png-e2b457a88e7808ac7efb70342ef23e9c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/Items/fishing_boots.png"
-dest_files=["res://.godot/imported/fishing_boots.png-4334e2fb64f79dc51899f6046c7cfd9f.ctex"]
+source_file="res://sprites/Decor/maison/escalier_topdown_maison.png"
+dest_files=["res://.godot/imported/escalier_topdown_maison.png-e2b457a88e7808ac7efb70342ef23e9c.ctex"]
 
 [params]
 

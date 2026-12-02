@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dk1ve17fytrxa"
-path="res://.godot/imported/banane.png-8881d567259e8f0550922ab1bccf2765.ctex"
+uid="uid://dospsi7niehvy"
+path="res://.godot/imported/fishing_line.png-0adbdc5344bf0b69f7170a8eda1906a8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/Items/banane.png"
-dest_files=["res://.godot/imported/banane.png-8881d567259e8f0550922ab1bccf2765.ctex"]
+source_file="res://sprites/Sunnyside_World_ASSET_PACK_V2.1/Items/fishing_line.png"
+dest_files=["res://.godot/imported/fishing_line.png-0adbdc5344bf0b69f7170a8eda1906a8.ctex"]
 
 [params]
 

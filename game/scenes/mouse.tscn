@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://dmxa1ttik7oyy"]
 
 [ext_resource type="Script" uid="uid://bmntruvg6nvlb" path="res://scriptsGD/mouse.gd" id="1_5v7j2"]
-[ext_resource type="Texture2D" uid="uid://c5fajyq7lb26y" path="res://sprites/Charactere/pointer.png" id="2_ouscy"]
+[ext_resource type="SpriteFrames" path="res://sprites/Charactere/main_animation_grab.tres" id="2_grab"]
 
 [sub_resource type="ConvexPolygonShape2D" id="ConvexPolygonShape2D_ouscy"]
 points = PackedVector2Array(-66.666664, 233.33331, -266.66666, -300, 266.66666, -100, 0, -33.333336)
@@ -15,7 +15,8 @@ position = Vector2(1, 1.5)
 scale = Vector2(0.015, 0.015)
 shape = SubResource("ConvexPolygonShape2D_ouscy")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=891184675]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=891184675]
 position = Vector2(1, 1)
-scale = Vector2(0.015, 0.015)
-texture = ExtResource("2_ouscy")
+scale = Vector2(0.5, 0.5)
+sprite_frames = ExtResource("2_grab")
+animation = &"idle"

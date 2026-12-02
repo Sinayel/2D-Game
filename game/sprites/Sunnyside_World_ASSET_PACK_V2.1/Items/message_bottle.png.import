@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b2k6vokygo5jc"
-path="res://.godot/imported/message_bottle.png-baaaa9b9ecc0d1a3dc92bd3b8c02f213.ctex"
+path="res://.godot/imported/message_bottle.png-5221cea5914a75151fcfcd7c54980193.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/Items/message_bottle.png"
-dest_files=["res://.godot/imported/message_bottle.png-baaaa9b9ecc0d1a3dc92bd3b8c02f213.ctex"]
+source_file="res://sprites/Sunnyside_World_ASSET_PACK_V2.1/Items/message_bottle.png"
+dest_files=["res://.godot/imported/message_bottle.png-5221cea5914a75151fcfcd7c54980193.ctex"]
 
 [params]
 

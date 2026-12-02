@@ -1,0 +1,55 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://cuqddqeq30kxl"]
+
+[ext_resource type="Texture2D" uid="uid://dkiy3i4i5665f" path="res://sprites/Charactere/main_animation_grab.png" id="1"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1"]
+atlas = ExtResource("1")
+region = Rect2(21, 0, 20, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2"]
+atlas = ExtResource("1")
+region = Rect2(0, 21, 20, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3"]
+atlas = ExtResource("1")
+region = Rect2(21, 21, 20, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0"]
+atlas = ExtResource("1")
+region = Rect2(0, 0, 20, 20)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1")
+}, {
+"duration": 1.4,
+"texture": SubResource("AtlasTexture_2")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_3")
+}],
+"loop": 0,
+"name": &"grab",
+"speed": 20.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_0")
+}],
+"loop": 0,
+"name": &"release",
+"speed": 20.0
+}]

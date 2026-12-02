@@ -29,10 +29,28 @@ func _ready() -> void:
 	trail.top_level = true
 	boost_timer.one_shot = true
 	boost_timer.timeout.connect(func(): current_max_speed = MAX_SPEED)
+	NavigationManager.on_trigger_player_spawn.connect(_on_spawn)
 	add_child(boost_timer)
 
+func _on_spawn(spawn_pos: Vector2, direction: String) -> void:
+	# On pose les PIEDS (la collision) sur le marker spawn, pas le centre du sprite
+	global_position = spawn_pos - $CollisionShape2D.position
+	velocity = Vector2.ZERO
+	trail.clear_points()
+	$Camera2D.reset_smoothing()  # sinon la caméra glisse depuis l'ancienne position
+	match direction:
+		"up": last_dir = "back"
+		"down": last_dir = "front"
+		"left":
+			last_dir = "left"
+			ANIMATED_SPRITE.flip_h = false
+		"right":
+			last_dir = "left"
+			ANIMATED_SPRITE.flip_h = true
+
 func _process(_delta: float) -> void:
-	var screen_pos := get_global_transform_with_canvas().origin
+	# L'origine du player est aux pieds : on centre la vignette sur le corps
+	var screen_pos := get_global_transform_with_canvas() * Vector2(0, -16)
 	var uv := screen_pos / get_viewport_rect().size
 	vignette.material.set_shader_parameter("center", uv)
 	

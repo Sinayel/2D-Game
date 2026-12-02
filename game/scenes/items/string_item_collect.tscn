@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://b8os5frybo44y"]
 
-[ext_resource type="Script" uid="uid://4271axyi4jbr" path="res://string_item_collect.gd" id="1_lg8jb"]
-[ext_resource type="Texture2D" uid="uid://dospsi7niehvy" path="res://sprites/Items/fishing_line.png" id="2_bq5l0"]
+[ext_resource type="Script" uid="uid://4271axyi4jbr" path="res://scriptsGD/items/string_item_collect.gd" id="1_lg8jb"]
+[ext_resource type="Texture2D" uid="uid://dospsi7niehvy" path="res://sprites/Sunnyside_World_ASSET_PACK_V2.1/Items/fishing_line.png" id="2_bq5l0"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_u6alo"]
 radius = 6.0

@@ -2,11 +2,8 @@
 
 [ext_resource type="Script" uid="uid://skafpauthco0" path="res://scriptsGD/player.gd" id="1_g2els"]
 [ext_resource type="Shader" uid="uid://y7ml15vp47ax" path="res://shaders/Blur.gdshader" id="3_qhqgy"]
-[ext_resource type="PackedScene" uid="uid://bm2cgj67d1007" path="res://scenes/inventory.tscn" id="4_dqkch"]
+[ext_resource type="PackedScene" uid="uid://bm2cgj67d1007" path="res://scenes/inventory/inventory.tscn" id="4_dqkch"]
 [ext_resource type="SpriteFrames" uid="uid://c68k56om6a7d6" path="res://sprites/Charactere/Petit_perso_attck-part.tres" id="4_qlg0r"]
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_wsu7u"]
-size = Vector2(66.66667, 102.22222)
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_ethd5"]
 shader = ExtResource("3_qhqgy")
@@ -20,23 +17,23 @@ shader_parameter/flicker_speed = 3.0
 shader_parameter/flicker_amount = 0.02
 shader_parameter/wobble_amount = 0.015
 
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_dqkch"]
+radius = 17.777779
+height = 44.444443
+
 [node name="Sprite2D" type="CharacterBody2D" unique_id=1732315940]
 position = Vector2(-1, 0)
 script = ExtResource("1_g2els")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=932907885]
-position = Vector2(1, 0)
+position = Vector2(1, -16)
+zoom = Vector2(1.3, 1.3)
 position_smoothing_enabled = true
 drag_horizontal_enabled = true
 drag_vertical_enabled = true
 drag_left_margin = 0.04
 drag_top_margin = 0.07
 drag_right_margin = 0.04
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1257154410]
-position = Vector2(-0.49999976, 2.5)
-scale = Vector2(0.225, 0.225)
-shape = SubResource("RectangleShape2D_wsu7u")
 
 [node name="Line2D" type="Line2D" parent="." unique_id=1542241886]
 top_level = true
@@ -55,8 +52,13 @@ mouse_filter = 2
 
 [node name="Inventory" parent="." unique_id=1776002208 instance=ExtResource("4_dqkch")]
 visible = false
-position = Vector2(-54, -93)
+position = Vector2(-54, -109)
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=107398431]
 sprite_frames = ExtResource("4_qlg0r")
 animation = &"idle"
+offset = Vector2(0, -8.43)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1257154410]
+scale = Vector2(0.225, 0.225)
+shape = SubResource("CapsuleShape2D_dqkch")

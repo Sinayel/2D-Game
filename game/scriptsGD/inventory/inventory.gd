@@ -5,7 +5,7 @@ const MOUSE_OFFSET := Vector2.ZERO
 func follow_mouse(item) -> void:
 	item.position = get_local_mouse_position() - item.size / 2
 
-const SlotClass = preload("res://scriptsGD/Slot.gd")
+const SlotClass = preload("res://scriptsGD/inventory/Slot.gd")
 @onready var inventory_slots = $TextureRect/GridSlotInventory
 var holding_item = null
 
