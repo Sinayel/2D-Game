@@ -7,7 +7,8 @@
 points = PackedVector2Array(0, -326.667, 200, -290, 333.33334, -166.66666, 266.66666, 233.33331, -200, 233.33331, -200, 166.66666, -333.3333, 33.33333, -333.3333, -100, -200, -100, -200, -270)
 
 [node name="mouse" type="Area2D" unique_id=2026124991]
-z_index = 1
+z_index = 100
+z_as_relative = false
 script = ExtResource("1_5v7j2")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=891184675]

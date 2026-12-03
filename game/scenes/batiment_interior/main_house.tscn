@@ -1905,7 +1905,7 @@ texture = ExtResource("4_gmmk2")
 12:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 4.9461155, -8, 4.9461155)
 13:4/0 = 0
 5:5/0 = 0
-5:5/0/y_sort_origin = 9
+5:5/0/y_sort_origin = 8
 5:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-5.8454094, -0.44964695, 5.66555, -0.62950516, 5.66555, 6.0252666, -6.0252676, 6.205126)
 6:5/0 = 0
 6:5/0/y_sort_origin = 10
@@ -2061,7 +2061,7 @@ layer_2/y_sort_enabled = true
 layer_2/tile_data = PackedInt32Array(-196614, 393219, 4, -5, 327683, 5, -327686, 327683, 6, 65530, 131075, 4, 131066, 131075, 5, -65533, 196611, 4, 3, 196611, 5, -65532, 262147, 4, 4, 262147, 5, -262150, 3, 6, -131077, 196611, 4, -65541, 196611, 5, -131076, 262147, 4, -65540, 262147, 5, 262143, 5, 0, 196608, 65541, 0)
 layer_3/name = "OnTable"
 layer_3/y_sort_enabled = true
-layer_3/tile_data = PackedInt32Array(-131077, 65539, 6, -65532, 65539, 6, 3, 327683, 5, 4, 327683, 5, -65540, 327683, 5)
+layer_3/tile_data = PackedInt32Array(-131077, 65539, 6, 3, 327683, 5, -65540, 327683, 5, 4, 327683, 5)
 
 [node name="player" parent="." unique_id=1618167918 instance=ExtResource("6_player")]
 position = Vector2(-9, -26)
