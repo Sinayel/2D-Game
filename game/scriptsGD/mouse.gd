@@ -1,4 +1,4 @@
-extends Area2D
+class_name Mouse extends Area2D
 
 var isVisible := false
 var is_grabbing := false

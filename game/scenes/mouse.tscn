@@ -1,22 +1,22 @@
 [gd_scene format=3 uid="uid://dmxa1ttik7oyy"]
 
 [ext_resource type="Script" uid="uid://bmntruvg6nvlb" path="res://scriptsGD/mouse.gd" id="1_5v7j2"]
-[ext_resource type="SpriteFrames" path="res://sprites/Charactere/main_animation_grab.tres" id="2_grab"]
+[ext_resource type="SpriteFrames" uid="uid://cuqddqeq30kxl" path="res://sprites/Charactere/main_animation_grab.tres" id="2_grab"]
 
 [sub_resource type="ConvexPolygonShape2D" id="ConvexPolygonShape2D_ouscy"]
-points = PackedVector2Array(-66.666664, 233.33331, -266.66666, -300, 266.66666, -100, 0, -33.333336)
+points = PackedVector2Array(0, -326.667, 200, -290, 333.33334, -166.66666, 266.66666, 233.33331, -200, 233.33331, -200, 166.66666, -333.3333, 33.33333, -333.3333, -100, -200, -100, -200, -270)
 
-[node name="Area2D" type="Area2D" unique_id=2026124991]
-z_index = 2
+[node name="mouse" type="Area2D" unique_id=2026124991]
+z_index = 1
 script = ExtResource("1_5v7j2")
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1113972737]
-position = Vector2(1, 1.5)
-scale = Vector2(0.015, 0.015)
-shape = SubResource("ConvexPolygonShape2D_ouscy")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=891184675]
 position = Vector2(1, 1)
 scale = Vector2(0.5, 0.5)
 sprite_frames = ExtResource("2_grab")
-animation = &"idle"
+animation = &"release"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1113972737]
+position = Vector2(1, 1.5)
+scale = Vector2(0.015, 0.015)
+shape = SubResource("ConvexPolygonShape2D_ouscy")

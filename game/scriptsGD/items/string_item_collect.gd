@@ -1,8 +1,3 @@
-extends Area2D
+extends CollectableItem
 
-var item_name = ""
-
-func _on_body_entered(body: Node2D) -> void:
-	if body is Player:
-		queue_free()
-		
+# Tout le comportement (ramassage + drag & drop) vient de CollectableItem.

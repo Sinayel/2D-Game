@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dlcyqr2usr7i5" path="res://scriptsGD/items/string_item.gd" id="1_3oftl"]
 
-[node name="stringItem" type="Control" unique_id=622275772]
+[node name="stringItemInventorySlot" type="Control" unique_id=622275772]
 z_index = 1
 layout_mode = 3
 anchors_preset = 0
