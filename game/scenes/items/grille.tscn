@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://dmdu54go1njys"]
+
+[ext_resource type="Script" uid="uid://c0xbu0ho76vcq" path="res://scriptsGD/items/draggable.gd" id="1_drag"]
+[ext_resource type="Texture2D" uid="uid://cqqn3xjud1jxi" path="res://sprites/Decor/objet_bloquants.png" id="1_rock"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rock"]
+size = Vector2(28, 21)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_block"]
+size = Vector2(24, 8)
+
+[node name="grille" type="Area2D" unique_id=693448443]
+script = ExtResource("1_drag")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1515759174]
+position = Vector2(0, -10.5)
+shape = SubResource("RectangleShape2D_rock")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1450684901]
+position = Vector2(0, -10.5)
+texture = ExtResource("1_rock")
+region_enabled = true
+region_rect = Rect2(34, 9, 28, 21)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1450684902]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1450684903]
+position = Vector2(0, -4)
+shape = SubResource("RectangleShape2D_block")

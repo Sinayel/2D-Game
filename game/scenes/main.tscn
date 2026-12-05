@@ -16,6 +16,8 @@
 [ext_resource type="Texture2D" uid="uid://dc8n64pt5h571" path="res://sprites/falaise.png" id="10_jbj1t"]
 [ext_resource type="PackedScene" uid="uid://b8os5frybo44y" path="res://scenes/items/string_item_collect.tscn" id="13_trceg"]
 [ext_resource type="PackedScene" uid="uid://isusn0c3cy74" path="res://scenes/door.tscn" id="14_a8y0u"]
+[ext_resource type="PackedScene" uid="uid://dmdu54go1njys" path="res://scenes/items/grille.tscn" id="17_muem4"]
+[ext_resource type="Script" uid="uid://bb21v5vgpejuy" path="res://scriptsGD/lighting.gd" id="18_light"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tefeu"]
 texture = ExtResource("1_tbgi4")
@@ -357,7 +359,7 @@ script = ExtResource("0_level")
 
 [node name="player" parent="." unique_id=1732315940 instance=ExtResource("1_o5qli")]
 z_index = 2
-position = Vector2(357, 267)
+position = Vector2(335, 204)
 
 [node name="speedBoost" parent="." unique_id=1097892751 instance=ExtResource("3_sugp2")]
 z_index = 2
@@ -385,7 +387,21 @@ position = Vector2(6, 2)
 [node name="spawn" parent="Node/doorN" index="1" unique_id=1246717628]
 position = Vector2(6, 4)
 
+[node name="grille" parent="." unique_id=693448443 instance=ExtResource("17_muem4")]
+z_index = 2
+position = Vector2(610, 308)
+
+[node name="grille3" parent="." unique_id=425567764 instance=ExtResource("17_muem4")]
+z_index = 2
+position = Vector2(367, 219)
+
+[node name="grille2" parent="." unique_id=320311529 instance=ExtResource("17_muem4")]
+z_index = 2
+position = Vector2(639, 318)
+
+[node name="Lighting" type="Node2D" parent="." unique_id=1847261593]
+script = ExtResource("18_light")
+
 [connection signal="area_entered" from="stringItemCollect" to="stringItemCollect" method="_on_area_entered"]
-[connection signal="body_entered" from="stringItemCollect" to="stringItemCollect" method="_on_body_entered"]
 
 [editable path="Node/doorN"]

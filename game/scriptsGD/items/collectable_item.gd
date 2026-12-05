@@ -14,6 +14,7 @@ var dragging := false    # true tant qu'on tient l'item avec le clic gauche
 var grab_offset := Vector2.ZERO  # écart item <-> souris au moment du grab
 
 func _ready() -> void:
+	add_to_group("cast_shadow")  # Lighting lui dessine une ombre portée
 	body_entered.connect(_on_collectable_body_entered)
 	area_entered.connect(_on_collectable_area_entered)
 	area_exited.connect(_on_collectable_area_exited)
