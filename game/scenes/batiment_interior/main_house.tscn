@@ -10,7 +10,6 @@
 [ext_resource type="PackedScene" uid="uid://dahb3k6tp3m6g" path="res://scenes/player.tscn" id="6_player"]
 [ext_resource type="PackedScene" uid="uid://dmxa1ttik7oyy" path="res://scenes/mouse.tscn" id="7_mouse"]
 [ext_resource type="Texture2D" uid="uid://ctruqec10xl8k" path="res://sprites/Decor/maison/chickxel-chat.png" id="7_utppj"]
-[ext_resource type="Script" uid="uid://clxon875mxo5j" path="res://shaders/lightning.gd" id="8_mrhtn"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_nlaq8"]
 texture = ExtResource("1_u4q01")
@@ -2043,6 +2042,17 @@ sources/3 = SubResource("TileSetAtlasSource_x4sld")
 sources/4 = SubResource("TileSetAtlasSource_0wswm")
 sources/5 = SubResource("TileSetAtlasSource_mrhtn")
 
+[sub_resource type="Gradient" id="Gradient_utppj"]
+interpolation_mode = 2
+offsets = PackedFloat32Array(0, 0.42897728)
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_wsu7u"]
+gradient = SubResource("Gradient_utppj")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1.795, 0)
+
 [node name="main_house" type="Node2D" unique_id=1051822932]
 y_sort_enabled = true
 script = ExtResource("1_0wswm")
@@ -2063,10 +2073,6 @@ y_sort_enabled = true
 use_parent_material = true
 tile_map_data = PackedByteArray("AAADAAIABAACAAIAAFD6/wMABAAAAAAAAGD6/wIABAABAAAAAGD7/wMABAAAAAEAAGD7/wIABAABAAEAAGD8/wMABAAAAAIAAGD8/wIABAABAAIAAGAFAAIABAAFAAAAAFAFAAMABAAFAAAAAHAEAAIABAACAAEAAFAEAAMABAADAAEAAFADAAMABAADAAIAAFA=")
 tile_set = SubResource("TileSet_gjvlt")
-
-[node name="shadow" type="Node2D" parent="TileMap" unique_id=165068545 node_paths=PackedStringArray("layer")]
-script = ExtResource("8_mrhtn")
-layer = NodePath("../Object")
 
 [node name="Object" type="TileMapLayer" parent="TileMap" unique_id=1956141887]
 y_sort_enabled = true
@@ -2120,6 +2126,22 @@ position = Vector2(6, 3)
 
 [node name="spawn" parent="tp_upstair/door3" index="1" unique_id=1246717628]
 position = Vector2(24, 3)
+
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=2076067546]
+position = Vector2(-71, -37)
+texture = SubResource("GradientTexture2D_wsu7u")
+
+[node name="PointLight2D2" type="PointLight2D" parent="." unique_id=1497955125]
+position = Vector2(68, -7)
+texture = SubResource("GradientTexture2D_wsu7u")
+
+[node name="PointLight2D3" type="PointLight2D" parent="." unique_id=1564722181]
+position = Vector2(-16, -72)
+texture = SubResource("GradientTexture2D_wsu7u")
+
+[node name="PointLight2D4" type="PointLight2D" parent="." unique_id=1822999176]
+position = Vector2(2, 53)
+texture = SubResource("GradientTexture2D_wsu7u")
 
 [editable path="tp_to_main/doorN"]
 [editable path="tp_downstair/door2"]

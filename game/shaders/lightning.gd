@@ -12,15 +12,21 @@ extends Node2D
 @export var flat: float = 0.4    # aplatissement (0 = collee au sol)
 @export var foot_offset: float = 16.0
 
+@export var night_gradient: Gradient
+@export var canva_module: CanvasModulate
+
 func _ready() -> void:
 	queue_redraw()
 
 func _process(delta: float) -> void:
 	time += delta * speed_time	# uniquement pour accelerer le temps en jeu
 	time = fmod(time, day_time + night_time) # temps en jeu, time % day_time + night_time
-	print(time)
+	var total_time = day_time + night_time
 	if time < day_time: # changement pour passer en "mode nuit"
 		day_progress = time / day_time # temps restant avant le debut de la journée
+	if canva_module and night_gradient:
+		var cycle = time / total_time
+		canva_module.color = night_gradient.sample(cycle)
 	queue_redraw()
 
 func _draw() -> void:
@@ -36,8 +42,8 @@ func _draw() -> void:
 		var region = Rect2(atlas.get_tile_texture_region(layer.get_cell_atlas_coords(cell))) # la region/forme de l'objet
 		var origin = Vector2(layer.get_cell_tile_data(cell).texture_origin) # position exacte de l'objet
 		
-		var dir = lerp(1, -1, day_progress)
-		var height = abs((day_progress - 0.5) * 2)
+		var dir = lerp(1, -1, day_progress) # savoir dans quelle direction aller, (1)droite/(-1)gauche
+		var height = abs((day_progress - 0.5) * 2) # donne une intensite/fondu pour savoir si on ai proche du matin
 		
 		var lean = dir * height * max_angle	# angle de l'image selon "l'heure" de la journée
 		
@@ -49,3 +55,4 @@ func _draw() -> void:
 		var dest = Rect2(-region.size.x / 2, -region.size.y, region.size.x, region.size.y)
 		draw_texture_rect_region(atlas.texture, dest, region, Color(0.0, 0.0, 0.0, 0.5))
 		# draw_rect(Rect2(position - size / 2, size), Color(1, 0, 0, 0.5))
+	
