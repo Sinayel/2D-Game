@@ -1,8 +1,5 @@
 extends Node
 
-# Script générique pour tous les niveaux (main, main_house, ...).
-# Au chargement, si on arrive par une porte, on place le joueur sur le spawn de la porte "door<tag>".
-
 func _ready() -> void:
 	var tag = NavigationManager.spawn_door_tag
 	if tag == null:

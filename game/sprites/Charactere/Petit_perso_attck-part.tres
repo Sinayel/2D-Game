@@ -1,6 +1,7 @@
 [gd_resource type="SpriteFrames" format=3 uid="uid://c68k56om6a7d6"]
 
 [ext_resource type="Texture2D" uid="uid://1mhv0pajmnvl" path="res://sprites/Charactere/Petit_perso_attck-part.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://bm841cktnteel" path="res://sprites/Charactere/Petit perso.png" id="2_hqpmj"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_45"]
 atlas = ExtResource("1")
@@ -403,6 +404,14 @@ animations = [{
 "loop": 0,
 "name": &"jump",
 "speed": 11.111
+}, {
+"frames": [{
+"duration": 1.33,
+"texture": ExtResource("2_hqpmj")
+}],
+"loop": 1,
+"name": &"new_animation",
+"speed": 11.0
 }, {
 "frames": [{
 "duration": 1.0,

@@ -36,10 +36,6 @@ drag_left_margin = 0.04
 drag_top_margin = 0.07
 drag_right_margin = 0.04
 
-[node name="Line2D" type="Line2D" parent="." unique_id=1542241886]
-top_level = true
-width = 1.0
-
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1055818203]
 
 [node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=108341828]

@@ -7,7 +7,6 @@ var is_dragged := false
 
 func _ready() -> void:
 	add_to_group("draggable")
-	add_to_group("cast_shadow")  # Lighting lui dessine une ombre qui le suit
 
 func start_drag() -> void:
 	is_dragged = true
