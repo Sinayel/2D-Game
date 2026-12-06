@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://b3jc8oqgk2j0a"]
+
+[ext_resource type="Script" uid="uid://barhcrfunlxda" path="res://scriptsGD/items/speedBoost.gd" id="1_7suac"]
+[ext_resource type="Texture2D" uid="uid://dk1ve17fytrxa" path="res://sprites/Sunnyside_World_ASSET_PACK_V2.1/Items/banane.png" id="2_7suac"]
+
+[node name="Node2D" type="Area2D" unique_id=1097892751]
+script = ExtResource("1_7suac")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1188365486]
+scale = Vector2(0.6882352, 0.72499996)
+texture = ExtResource("2_7suac")
+
+[node name="CollisionShape2D" type="CollisionPolygon2D" parent="." unique_id=1822450693]
+position = Vector2(1, 2)
+rotation = 0.8238263
+polygon = PackedVector2Array(-3.7774189, -6.223432, -2.255585, -3.4514253, -1.4675019, -1.3588372, -2.038256, 2.2012527, -3.3427608, 5.081924, -3.2884288, 6.495094, -1.8209269, 7.853931, 2.255585, 3.4514256, 2.8806713, 1.3045049, 2.826339, -0.10866457, 2.7720068, -1.5218339, 2.7176745, -2.9350033, 1.9839237, -3.614422, 1.9295914, -5.0275917, 0.46208978, -6.386429, -1.6848309, -7.011515, -3.8317513, -7.636602, -4.51117, -6.9028506)
