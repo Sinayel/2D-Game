@@ -13,5 +13,7 @@ func _ready():
 
 	if randi() % 2 == 0:
 		item_name = "fishing_line"
+		$TextureRect.texture = load("res://sprites/Sunnyside_World_ASSET_PACK_V2.1/Items/fishing_line.png")
 	else:
 		item_name = "banane"
+		$TextureRect.texture = load("res://sprites/Sunnyside_World_ASSET_PACK_V2.1/Items/banane.png")

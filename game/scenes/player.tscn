@@ -61,6 +61,6 @@ scale = Vector2(0.225, 0.225)
 shape = SubResource("CapsuleShape2D_dqkch")
 
 [node name="mouse" parent="." unique_id=2026124991 instance=ExtResource("5_qlg0r")]
-z_index = 1
+z_index = 2
 z_as_relative = true
 position = Vector2(60, -39)

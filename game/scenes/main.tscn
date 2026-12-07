@@ -327,7 +327,7 @@ sources/8 = SubResource("TileSetAtlasSource_jbj1t")
 sources/9 = SubResource("TileSetAtlasSource_muem4")
 
 [sub_resource type="Gradient" id="Gradient_0ld40"]
-offsets = PackedFloat32Array(0, 0.09065934, 0.3598901, 0.5467033, 0.70604396, 0.8104396, 0.9423077, 1)
+offsets = PackedFloat32Array(0, 0.10164835, 0.3598901, 0.5467033, 0.74450547, 0.8269231, 0.9532967, 1)
 colors = PackedColorArray(0.5529412, 0.6431373, 0.78039217, 1, 1, 0.9529412, 0.85882354, 1, 1, 1, 1, 1, 1, 0.9411765, 0.83137256, 1, 0.8509804, 0.49019608, 0.42352942, 1, 0.11372549, 0.16078432, 0.3019608, 1, 0.09411765, 0.13333334, 0.2509804, 1, 0.5529412, 0.6431373, 0.78039217, 1)
 
 [node name="Map" type="TileMap" unique_id=1933314075]

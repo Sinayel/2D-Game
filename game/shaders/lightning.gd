@@ -32,6 +32,9 @@ func _process(delta: float) -> void:
 func _draw() -> void:
 	if time >= day_time:
 		return
+	var fade_in = smoothstep(0.0, 0.1, day_progress)	# apparition sur les 10 % du début
+	var fade_out = 1.0 - smoothstep(0.9, 1.0, day_progress)	# disparition sur les 10 % de la fin
+	var alpha = 0.5 * fade_in * fade_out
 	for cell in layer.get_used_cells():
 		var position = layer.map_to_local(cell)	# position au centre de la tile
 		var size = Vector2(layer.tile_set.tile_size)	# taille de la tile
@@ -53,6 +56,6 @@ func _draw() -> void:
 		
 		draw_set_transform_matrix(Transform2D(Vector2.RIGHT, Vector2(-lean, flat), foot)) # deforme l'objet uniquement sur l'axe Y
 		var dest = Rect2(-region.size.x / 2, -region.size.y, region.size.x, region.size.y)
-		draw_texture_rect_region(atlas.texture, dest, region, Color(0.0, 0.0, 0.0, 0.5))
+		draw_texture_rect_region(atlas.texture, dest, region, Color(0.0, 0.0, 0.0, alpha))
 		# draw_rect(Rect2(position - size / 2, size), Color(1, 0, 0, 0.5))
 	
